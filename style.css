@@ -1,0 +1,13 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --dark-bg: rgb(37, 39, 46);
+}
+
+body {
+  background-color: var(--dark-bg);
+}
